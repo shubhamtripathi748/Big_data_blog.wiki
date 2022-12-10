@@ -1,4 +1,5 @@
-**1.Word Count Program Using PySpark**
+**1.Word Count Program Using PySpark ?**
+
 
 
    spark=SparkSession.builder.master("local").appName("wordCount").getOrCreate()
@@ -8,6 +9,7 @@
     output = counts.collect()
     for (word, count) in output:
         print("%s: %i" % (word, count)) 
+
 
 ---------------------------------------------------------------------------------------------
 **2.Determine if a string is a permutation of another string ?**
