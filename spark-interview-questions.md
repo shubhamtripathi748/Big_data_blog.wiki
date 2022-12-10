@@ -40,5 +40,19 @@ def arePermutation(str1,str2):
 	
 	return True
 ---------------------------------------------------------------------------------------
+**3.advantage of immutable ?**
+    Immutable data is definitely safe to share across processes. Immutable data can as easily live in memory as on disk.
+    and Immutable allow to makes recreating the RDD parts possible at any given instance
+
+4. Logical plan for logical below two query
+   a.spark.sql("select count(*) from table_name").show()
+   b.spark.sql("select * from titanic_csv").show()
+   
+  Answer: count(*) will require Exchange of data between the Executors.
+
+
+
+
+
 
 
