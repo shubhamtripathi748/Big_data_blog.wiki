@@ -1,6 +1,7 @@
 # Programming Questions during Big Data Interview
 
 **1.Word Count Program Using PySpark**
+
    spark=SparkSession.builder.master("local").appName("wordCount").getOrCreate()
    sc=spark.sparkContext
    text_file=sc.textFile("abc.txt")
