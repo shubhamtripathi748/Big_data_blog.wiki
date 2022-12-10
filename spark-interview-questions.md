@@ -10,6 +10,35 @@
     for (word, count) in output:
         print("%s: %i" % (word, count)) 
 
+---------------------------------------------------------------------------------------------
+**2.Determine if a string is a permutation of another string ?**
+example
+'Nib', 'bin' -> False
+'act', 'cat' -> True
+'a ct', 'ca t' -> True
+'Abhishek', 'bhAishek' ->True**
 
+solution
+
+def arePermutation(str1,str2):
+    n1=len(str1)
+	n2=len(str2)
+    if (n1 != n2):
+		return False
+	
+    a=sorted(str1)
+    str1=" ".join(a)
+    
+	b=sorted(str2)
+    str2=" ".join(b)
+    
+    #compare 
+	
+	for i in range(0,n2,1):
+	    if(str1[i] != str2[i]):
+		return False
+	
+	return True
+---------------------------------------------------------------------------------------
 
 
